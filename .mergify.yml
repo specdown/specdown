@@ -2,24 +2,24 @@ queue_rules:
   - name: default
     merge_method: merge
     merge_conditions:
-      - status-success=run-tests / check-conventional-commits / check-conventional-commits
-      - status-success=run-tests / cargo-audit
-      - status-success=run-tests / cargo-test (macos-latest)
-      - status-success=run-tests / cargo-test (ubuntu-latest)
-      - status-success=run-tests / cargo-test (windows-latest)
-      - status-success=run-tests / lint (ubuntu-latest)
-      - status-success=run-tests / lint (windows-latest)
+      - check-success=run-tests / check-conventional-commits / check-conventional-commits
+      - check-success=run-tests / cargo-audit
+      - check-success=run-tests / cargo-test (macos-latest)
+      - check-success=run-tests / cargo-test (ubuntu-latest)
+      - check-success=run-tests / cargo-test (windows-latest)
+      - check-success=run-tests / lint (ubuntu-latest)
+      - check-success=run-tests / lint (windows-latest)
 
 pull_request_rules:
   - name: automatic rebase for dependencies
     conditions:
-      - status-success=run-tests / check-conventional-commits / check-conventional-commits
-      - status-success=run-tests / cargo-audit
-      - status-success=run-tests / cargo-test (macos-latest)
-      - status-success=run-tests / cargo-test (ubuntu-latest)
-      - status-success=run-tests / cargo-test (windows-latest)
-      - status-success=run-tests / lint (ubuntu-latest)
-      - status-success=run-tests / lint (windows-latest)
+      - check-success=run-tests / check-conventional-commits / check-conventional-commits
+      - check-success=run-tests / cargo-audit
+      - check-success=run-tests / cargo-test (macos-latest)
+      - check-success=run-tests / cargo-test (ubuntu-latest)
+      - check-success=run-tests / cargo-test (windows-latest)
+      - check-success=run-tests / lint (ubuntu-latest)
+      - check-success=run-tests / lint (windows-latest)
       - base=master
       - author=dependabot[bot]
     actions:
