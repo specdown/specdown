@@ -1697,9 +1697,9 @@ dependencies = [
 
 [[package]]
 name = "termdiff"
-version = "4.2.2"
+version = "4.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b8eab86fad41ce3aa9776c31c1440e31bf84e484dce0f0c5b390c37f57750390"
+checksum = "4f084412cc6f09f83e5a97d0b63b700b2c830b9a1a60b75d87fb3a3762e93917"
 dependencies = [
  "crossterm",
  "similar",
